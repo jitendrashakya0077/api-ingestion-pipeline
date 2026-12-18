@@ -1,0 +1,10 @@
+[project]
+name = "api-ingestion-pipeline"
+version = "1.0.0"
+description = "Resilient REST ingestion: pagination, retries, rate limits, checkpoints, schema drift"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
